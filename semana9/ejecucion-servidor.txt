@@ -1,0 +1,18 @@
+¿Qué ocurre cuando ejecutas node server.js?
+
+Al ejecutar el comando node server.js, Node.js inicia el servidor web utilizando Express y queda escuchando solicitudes en el puerto 3000.
+
+¿Qué mensaje aparece en la terminal?
+
+Servidor ejecutándose en puerto 3000
+
+¿Qué sucede cuando visitas la ruta /estado?
+
+Al ingresar a la ruta http://localhost:3000/estado, el servidor responde con un objeto JSON que informa que el servidor está funcionando y que el servicio corresponde a una API comunitaria.
+
+Resultado JSON mostrado en el navegador:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
